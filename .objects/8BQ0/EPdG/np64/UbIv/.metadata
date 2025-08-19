@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Close",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "UbIvfjH8D0OsDgqbDV-xrw",
+  "Reference": "lmiGY9MyrEGJdl0VOIk59w/UbIvfjH8D0OsDgqbDV-xrw",
+  "ParentRef": "lmiGY9MyrEGJdl0VOIk59w/np647vWLvkeSAgAKMCFDYA",
+  "Created": "2025-06-19T08:46:07.7813239Z",
+  "Updated": "2025-06-19T08:46:07.7813239Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.6.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

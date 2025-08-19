@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="UFj4zwMiUUyh9prBRE1cKw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="sha1-online.com" CVScreenId="aade85a2-80b7-4311-847d-4d259532f00e" CvType="AnyWordGroup" DesignTimeRectangle="469, 591, 610, 27" ElementType="Text" FullSelectorArgument="&lt;webctrl id='result-sha1' tag='SPAN' /&gt;" Guid="00b4b30e-c34b-41fe-910b-42e26e6bfc02" ScopeSelectorArgument="&lt;html app='chrome.exe' title='SHA1 online' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="None">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="aade85a2-80b7-4311-847d-4d259532f00e" CvTextArea="670, 567, 123, 21" CvTextArgument="Result for" CvType="Text" DesignTimeRectangle="671, 567, 122, 21" ElementType="Text" Guid="a8981508-2503-4270-92c5-bb88b962733d" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="ab44547fa1692299c7fd89a2e16151ee.png" xmlns="">09X29ikJ5Pke5Ljho5dloNg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome SHA1 online",
+  "Type": "Screen",
+  "Id": "UyEWxW56dU-13vO1d5WShw",
+  "Reference": "lmiGY9MyrEGJdl0VOIk59w/UyEWxW56dU-13vO1d5WShw",
+  "ParentRef": "lmiGY9MyrEGJdl0VOIk59w/WclDhA1krESPOnMoHGPqqw",
+  "Created": "2025-06-18T05:58:01.7476299Z",
+  "Updated": "2025-06-18T05:58:01.7476299Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.6.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

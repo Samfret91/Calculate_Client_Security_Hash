@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Login",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "5F-A7vAO-UKJD2_yZKoQIQ",
+  "Reference": "lmiGY9MyrEGJdl0VOIk59w/5F-A7vAO-UKJD2_yZKoQIQ",
+  "ParentRef": "lmiGY9MyrEGJdl0VOIk59w/PBEh_vebB0WeJkplNi1aAw",
+  "Created": "2025-06-17T21:50:11.3583792Z",
+  "Updated": "2025-06-17T21:50:11.3583792Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.6.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
